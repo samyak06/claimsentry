@@ -1,0 +1,24 @@
+# ClaimSentry
+
+"AI-Based Healthcare Insurance Claim Fraud Investigation Platform"
+
+ClaimSentry is a healthcare insurance claim investigation prototype designed to help investigators identify suspicious claims, detect duplicate submissions, review billing inconsistencies and support evidence-based decisions.
+
+# Key Features
+- Claims dashboard
+- Claim investigation interface
+- Duplicate claim detection interface
+- Billing anomaly review
+- Investigation evidence and risk indicators
+- AI chatbot interface
+
+## Technology
+- HTML
+- CSS
+- JavaScript
+
+## Project Status
+Academic Agentic AI capstone prototype. Features and integrations are subject to implementation and testing.
+
+## Disclaimer
+ClaimSentry is an investigation-support prototype. A risk indicator does not establish fraud, and final decisions require human review.
