@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101b2d" />
+  <title>ClaimSentry — Claims Intelligence</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">CS</div><div><div class="brand-name">ClaimSentry</div><div class="brand-sub">CLAIMS INTELLIGENCE</div></div></div>
+    <div class="workspace-label">WORKSPACE</div>
+    <nav class="nav-list" aria-label="Main navigation">
+      <button class="nav-item active" data-page="overview"><span class="nav-icon">◫</span> <span data-i18n="overview">Overview</span></button>
+      <button class="nav-item" data-page="claims"><span class="nav-icon">▤</span> <span data-i18n="claims">Claims queue</span> <span class="nav-count" id="queueCount">08</span></button>
+      <button class="nav-item" data-page="investigations"><span class="nav-icon">⌕</span> <span data-i18n="investigations">Investigations</span></button>
+      <button class="nav-item" data-page="duplicates"><span class="nav-icon">⧉</span> <span data-i18n="duplicates">Duplicate finder</span></button>
+      <button class="nav-item" data-page="billing"><span class="nav-icon">⌁</span> <span data-i18n="billing">Billing anomaly detection</span></button>
+      <button class="nav-item" data-page="network"><span class="nav-icon">⌘</span> <span data-i18n="network">Evidence graph</span></button>
+      <div class="nav-divider"></div>
+      <div class="workspace-label">INTELLIGENCE</div>
+      <button class="nav-item" data-page="agents"><span class="nav-icon">✳</span> <span data-i18n="agents">Agent workspace</span> <span class="live-dot"></span></button>
+      <button class="nav-item" data-page="chatbot"><span class="nav-icon">◇</span> <span data-i18n="chatbot">AI investigation assistant</span></button>
+      <button class="nav-item" data-page="policies"><span class="nav-icon">▧</span> <span data-i18n="policies">Policy library</span></button>
+      <button class="nav-item" data-page="analytics"><span class="nav-icon">▥</span> <span data-i18n="analytics">Analytics</span></button>
+      <button class="nav-item" data-page="reports"><span class="nav-icon">▨</span> <span data-i18n="reports">Reports</span></button>
+      <button class="nav-item" data-page="notifications"><span class="nav-icon">◉</span> <span data-i18n="notifications">Notifications</span></button>
+      <button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span> <span data-i18n="profile">Profile & settings</span></button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="privacy-card"><div class="privacy-icon">♢</div><div><strong data-i18n="privacy">Privacy-first demo</strong><p data-i18n="privacyText">Sample records only. No real patient data.</p></div></div>
+      <button class="profile-button" data-page="settings"><div class="avatar">AR</div><div class="profile-copy"><strong id="profileName">Alex Rivera</strong><span id="profileRole">Claims investigator</span></div><span class="more">···</span></button>
+    </div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="breadcrumbs"><span data-i18n="workspace">Workspace</span><b>/</b><strong id="crumb">Overview</strong></div><div class="top-actions"><div class="system-status"><span class="live-dot"></span> <span data-i18n="demo">Demo environment</span></div><button class="icon-button" data-page="notifications" title="Notifications">♧<i></i></button><div class="top-avatar">AR</div></div></header>
+    <div class="page-wrap" id="pageContent"></div>
+    <footer class="footer"><span>ClaimSentry <b>•</b> Academic prototype</span><span>All records and risk signals are synthetic demonstration data.</span></footer>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<div class="modal-backdrop" id="modalBackdrop"><section class="modal" id="modal" role="dialog" aria-modal="true"></section></div>
+<div id="authOverlay" class="auth-overlay" aria-hidden="true"></div>
+<script src="app.js"></script>
+</body>
+</html>
